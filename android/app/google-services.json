@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "687166563883",
+    "project_id": "fleetlink-87a8d",
+    "storage_bucket": "fleetlink-87a8d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:687166563883:android:3d68934287dcc1b319ec6e",
+        "android_client_info": {
+          "package_name": "com.example.fleetlink_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCO0-1YWHs4pW-W7176qzQpZBR_4xWbxNY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
